@@ -1,0 +1,9 @@
+# HuntRoom account data and credentials
+session.json
+config.json
+rooms.json
+huntroom.lock
+.huntroom-*.tmp
+
+# Built binary
+/huntroom
